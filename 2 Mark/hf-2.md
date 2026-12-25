@@ -1,0 +1,30 @@
+- What is double fertilization?
+- What is atavism? Give an example in plants.
+- What is single cell protein (SCP)?
+- Why are green algae not likely to be found in the deepest strata of the ocean? Give one reason.
+- Pyramid of energy is always upright. Give reasons.
+- What is co-evolution?
+- Differentiate primary introduction from secondary introduction.
+- What is cantharophily?
+- What is pseudocereal? Give an example.
+- What is phytoremediation?
+- What is pollen kitt?
+- Define codominance.
+- What is the ten percent law?
+- What is biofortification?
+- Define back cross.
+- What is gene mapping?
+- What is pedology?
+- What is an embryoid? Write one application.
+- What is an endemic species? Give one example.
+- What is a cybrid?
+- Define biopiracy.
+- What is the Green Revolution?
+- How does the orchid *Ophrys* ensure pollination by bees?
+- What is transfection?
+- What is ornithophily?
+- What is cytoplasmic inheritance?
+- What is heterosis?
+- Name the chemicals used in gene transfer.
+- What is organic farming?
+- What is ozone hole?

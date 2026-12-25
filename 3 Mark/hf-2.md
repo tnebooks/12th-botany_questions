@@ -1,0 +1,31 @@
+- List out the functions of tapetum.
+- Give an account of cryopreservation.
+- What is thermal stratification? Mention its types.
+- What is carbon capture and storage (CCS)?
+- Write short notes on bio-monitoring.
+- Give any three significances of ploidy.
+- Name the levels of ecological hierarchy.
+- Give any three objectives of plant breeding.
+- Differentiate grafting and layering.
+- Write the protocol for artificial seed preparation.
+- How does anemochory differ from zoochory?
+- What is polyembryony? How is it commercially exploited?
+- What are the reasons for Mendel's success in his breeding experiments?
+- Write the advantages of herbicide-tolerant crops.
+- What is albedo effect? Write its effects.
+- What is edge effect?
+- From which plant is quinine obtained? Write its uses.
+- Enumerate the uses of turmeric. (Compulsory)
+- What is cytoplasmic inheritance?
+- Write any three importance of Geographic Information System (GIS).
+- Write the uses of *Tectona grandis*.
+- Give the significance of a food web.
+- What are endemic centres and endemic plants? Give one example.
+- Write the advantages of artificial seeds.
+- Write the effects of global warming on plants.
+- Name the green house gases.
+- Differentiate primary succession and secondary succession.
+- Mention the types of hybridization.
+- Write the uses of black pepper.
+- How do sacred groves help in the conservation of biodiversity?
+- Mention the characters of anemophilous flowers.

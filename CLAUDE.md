@@ -37,10 +37,10 @@ answers:
   - <correct answer>
 ---
 
-## <Clean question text without leading numbers>
+<Clean question text without leading numbers>
 
 ---
 
-#### <Factual, truth-based biological reasoning and justification>
+<Factual, truth-based biological reasoning and justification>
 ```
 
